@@ -16,7 +16,7 @@
 
 <br/>
 
-**7 Curated Monorepos &nbsp;&bull;&nbsp; 58+ Applied Projects & Production Apps &nbsp;&bull;&nbsp; Hardware-to-Cloud & Agentic AI**
+**7 Curated Monorepos &nbsp;&bull;&nbsp; 61+ Applied Projects & Production Apps &nbsp;&bull;&nbsp; Hardware-to-Cloud & Agentic AI**
 
 </div>
 
@@ -26,10 +26,10 @@
 
 Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lisansı ile uzmanlaşmış, gömülü donanım seviyesinden dağıtık otonom yapay zeka sistemlerine kadar uçtan uca üretim yazılımları inşa eden Yapay Zeka Mühendisiyim. Çalışmalarım; deterministik mühendislik güvenilirliğini modern LLM ajanları, çok modlu bilgi geri çağırma ve gerçek zamanlı bilgisayarlı görü mimarileriyle birleştirmeye odaklanır:
 
-- **Çoklu Ajan Orkestrasyonu, MCP & Otomasyon:** LangGraph/StateGraph ve `asyncio` paralel iş hatları, TypeScript/Python **Model Context Protocol (MCP)** sunucuları, n8n otonom iş akışları ile insan onaylı (Human-in-the-Loop) ve 2 adımlı güvenlik duvarlı ajan sistemleri tasarlıyorum.
-- **Hibrit & Çok Modlu RAG (VLM + SQL + Vector):** Yerel (Ollama, Faster-Whisper, Vosk, Türkçe SBERT) ve bulut (Gemini, OpenAI, Groq) modellerini salt-okunur SQLite, FAISS/Qdrant, Dense + BM25 + RRF hibrit arama ve Pydantic v2 yapılandırılmış çıktılarla birleştiren halüsinasyon kontrollü sistemler geliştiriyorum.
+- **Çoklu Ajan Orkestrasyonu, MCP & Otomasyon:** LangGraph/StateGraph (`interrupt()` / `Command(resume=...)` döngüsel HITL) ve `asyncio` paralel iş hatları, TypeScript/Python **Model Context Protocol (MCP)** sunucuları, deterministik kod tabanı mimari analizi ve ajan akış simülatörleri, n8n otonom iş akışları ve 2 adımlı güvenlik duvarlı ajan sistemleri tasarlıyorum.
+- **Hibrit & Çok Modlu RAG (VLM + SQL + Vector):** Yerel (Ollama, Faster-Whisper, Vosk, Türkçe SBERT) ve bulut (Gemini, OpenAI, Groq) modellerini salt-okunur SQLite, FAISS/Qdrant/ChromaDB (Corrective RAG), Dense + BM25 + RRF hibrit arama, ücretsiz web arama fallback'i ve Pydantic v2 yapılandırılmış çıktılarla birleştiren halüsinasyon kontrollü sistemler geliştiriyorum.
 - **Gerçek Zamanlı Bilgisayarlı Görü & 3D Geometri:** YOLOv8, MediaPipe, PyTorch (MLP/Autoencoder), OpenCV 2D/3D kamera metrolojisi (`solvePnP`, çift yönlü homografi, ArUco/EXIF kalibrasyonu), belge aydınlatma normalizasyonu/OCR ve uç donanım (Edge AI) çıkarım boru hatları kuruyorum.
-- **Donanımdan Buluta & Full-Stack Ürünleştirme:** STM32 (C), ESP32 ve CAN Bus telemetrisinden AWS (S3, Athena) analitiğine; FastAPI (REST/SSE), PySide6/Win32 masaüstü uygulamaları, React 19/TypeScript, mobil PWA, yerel Android (Kotlin) ve otomatik test paketleriyle (Pytest/Vitest) uçtan uca ürünler teslim ediyorum.
+- **Donanımdan Buluta & Full-Stack Ürünleştirme:** STM32 (C), ESP32 ve CAN Bus telemetrisinden AWS (S3, Athena) analitiğine; FastAPI (REST/SSE), Next.js 15 / React 19 / TypeScript, PySide6/Win32 masaüstü uygulamaları, mobil PWA, yerel Android (Kotlin) ve otomatik test paketleriyle (Pytest/Vitest) uçtan uca ürünler teslim ediyorum.
 
 ---
 
@@ -96,6 +96,26 @@ Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lis
       <p>Ek derinlik donanımı olmadan standart kart, A4 kağıt veya ArUco işaretçi üzerinden santimetre hassasiyetinde 2D/3D ölçüm yapan mobil PWA. EXIF odak kalibrasyonu, çift yönlü homografi, Lab+Canny+DP otomatik boş zemin bulucu, çoklu 3D mobilya yerleşimi, SAT çarpışma ve &lt; 55 cm dar geçit analizi sunar.</p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/Rasittekin18/generative-ai-llm-lab/tree/main/ArchLens-Studio">ArchLens Studio — Codebase Visualizer &amp; Agentic Flow Simulator</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Next.js_15-React_Flow-0F172A?style=flat-square" />
+        <img src="https://img.shields.io/badge/FastAPI-Python_AST-0284C7?style=flat-square" />
+        <img src="https://img.shields.io/badge/Zero_API_Key-Docker_%26_Desktop-4F46E5?style=flat-square" />
+      </p>
+      <p>Harici API anahtarı gerektirmeden yerel proje klasörlerini (Python AST, JS/TS import, FastAPI endpoint, Docker/Compose, <code>AGENTS.md</code>/<code>.claude/</code> yapıları) deterministik olarak tarayıp tıklanabilir sistem mimarisi çıkaran etkileşimli masaüstü/web aracı. Kaynak kod önizlemesi ve adım adım Agentic Engineering akış simülasyonları (Context Stack, Ralph Loop, MCP vs Skills, Multi-Agent Swarm) sunar.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/Rasittekin18/generative-ai-llm-lab/tree/main/RepairCoach-AI">RepairCoach AI — Differential Repair Coach (WIP)</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/LangGraph-HITL_Interrupt-0F172A?style=flat-square" />
+        <img src="https://img.shields.io/badge/ChromaDB-Corrective_RAG-0284C7?style=flat-square" />
+        <img src="https://img.shields.io/badge/Gemini_Vision-Safety_Guardrail-4F46E5?style=flat-square" />
+      </p>
+      <p>Aktif geliştirme aşamasında olan; <code>LangGraph</code> <code>interrupt()</code>/<code>Command(resume=...)</code> döngüsüyle adım adım fiziksel eleme testleri yaptıran multimodal ev/cihaz tamir koçu. Gaz/voltaj/duman risklerinde DIY adımlarını kilitleyen <code>SafetyAssessment</code> kalkanı, yerel PDF kılavuzları için <code>ChromaDB</code> Corrective RAG, DuckDuckGo web yedeği ve <code>SqliteSaver</code> oturum kalıcılığı içerir.</p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -104,6 +124,7 @@ Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lis
 
 | Uygulama | Alan | Mimari & Öne Çıkan Özellikler | Temel Teknolojiler |
 | :--- | :--- | :--- | :--- |
+| **[`DeepResearch AI (WIP)`](https://github.com/Rasittekin18/generative-ai-llm-lab/tree/main/DeepResearch-AI)** | Çok Ajanlı Araştırma | `Planner → Async Search/Scraping → TF-IDF RAG → Critic → Reporter` çok ajanlı boru hattıyla satın alma araştırması yapan, çelişki denetleyip kaynak linkli karşılaştırma matrisi üreten FastAPI + SSE web uygulaması. | FastAPI, SSE, Groq / Gemini, Pydantic v2, `ddgs`, `lxml`, SQLite |
 | **[`LectureMind`](https://github.com/Rasittekin18/generative-ai-llm-lab/tree/main/LectureMind)** | Video & Ders RAG | `Faster-Whisper` + Silero VAD transkripsiyon, TextTiling/TF-IDF konu bölümleme, tıklanabilir `[MM:SS]` oynatıcı senkronizasyonlu Hibrit RAG (Dense + BM25 + RRF) ve sınav/ödev çıkarımı. | FastAPI, Faster-Whisper, Sentence-Transformers, BM25, yt-dlp |
 | **[`ContextLingo`](https://github.com/Rasittekin18/generative-ai-llm-lab/tree/main/ContextLingo)** | Masaüstü NLP Asistanı | Windows genelinde `Alt+Q/W` ile panoyu bozmadan çalışan çift yönlü (EN-TR) bağlamsal çeviri ve yazma koçu; paralel yerel Hugging Face NER + çoklu LLM, LRU önbellek, SQLite defter ve QLoRA şablonu. | FastAPI, PySide6, Win32 API, Transformers (NER), QLoRA/PEFT |
 | **[`n8n AI & Tech Agent`](https://github.com/Rasittekin18/generative-ai-llm-lab/tree/main/n8n-AI-News-Telegram-Agent)** | Otonom İş Akışı | Sıfır API maliyeti ve sıfır üçüncü parti eklenti ile yerel Ollama (`qwen2.5:3b`) tool-calling kullanarak günlük TR (Google News RSS) + Global (HN Algolia) AI bülteni üreten Telegram ajanı. | n8n, Ollama (`qwen2.5:3b`), HTTP Tool, RSS, Telegram API |
@@ -112,6 +133,7 @@ Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lis
 | **[`JobFit AI`](https://github.com/Rasittekin18/applied-machine-learning/tree/main/JobFit_AI)** | Kariyer & ATS Analizi | PDF/DOCX CV ve iş ilanlarını hibrit skorla (%40 TF-IDF + %60 beceri) eşleştiren, 4 boyutlu Plotly radar ve 5-Fold CV çoklu model benchmark sunan web uygulaması (25 Pytest testi). | Scikit-Learn, TF-IDF, Streamlit, Plotly, PyMuPDF, Pytest |
 | **[`AirTouch v2.1 Pro`](https://github.com/Rasittekin18/deep-learning-foundations/tree/main/AirTouch)** | Temassız Kontrol & Sesli AI | 21 noktalı 3D el iskeleti (`MediaPipe` + PyTorch Residual MLP), çevrimdışı Türkçe sesli komut (`Vosk`), dinamik YouTube açma, 4 katmanlı anti-spam koruması ve çift ekran PiP HUD (52 Pytest testi). | PyTorch, MediaPipe, Vosk TR ASR, OpenCV, Streamlit, Pytest |
 | **[`Smart Wake-Up RL`](https://github.com/Rasittekin18/reinforcement-learning-lab/tree/main/05-smart-wake-up-assistant)** | Pekiştirmeli Öğrenme & Mobil | Biyolojik sirkadiyen uyku simülasyonu, anti-hacking ödül şekillendirmeli PyTorch DQN, interaktif Q-Inspector Streamlit paneli ve sıfır bağımlılıklı yerel Android 14 (Kotlin) uygulaması (17 test). | PyTorch DQN, Gymnasium, Streamlit, Android (Kotlin), Pytest |
+| **[`PhotoPDF Studio`](https://github.com/Rasittekin18/web-applications-showcase/tree/main/photo-to-pdf)** | İstemci PDF Stüdyosu | Sunucuya dosya yüklemeden tarayıcıda çalışan 7 araçlı kapsamlı PDF stüdyosu: Fotoğraf-PDF (doğal sıralama & belge tarama modu), Birleştir, Böl, Düzenle, PDF-Fotoğraf, Sıkıştır ve Türkçe Filigran/Sayfa Numarası. | Vanilla JS, `jsPDF`, `pdf-lib`, `PDF.js`, `JSZip`, Canvas API |
 
 ---
 
@@ -135,7 +157,7 @@ Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lis
         <img src="https://img.shields.io/badge/n8n-AI_Agents-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
         <img src="https://img.shields.io/badge/Ollama-Local_LLM%2FVLM-1E293B?style=flat-square" />
         <br/>
-        Çoklu Ajan Sistemleri (Multi-Agent Systems), ReAct Deseni, Paralel <code>asyncio</code> Yürütme, Pydantic v2 Yapılandırılmış Çıktılar, İnsan Onaylı (Human-in-the-Loop) Akışlar, Salt-Okunur SQL &amp; 2 Adımlı Güvenlik Duvarları.
+        Çoklu Ajan Sistemleri (Multi-Agent Systems), ReAct Deseni, LangGraph HITL (<code>interrupt</code>/<code>resume</code>) Döngüleri, Paralel <code>asyncio</code> Yürütme, Pydantic v2 Yapılandırılmış Çıktılar, Ajan Akış Simülasyonu, Salt-Okunur SQL &amp; 2 Adımlı Güvenlik Duvarları.
       </td>
     </tr>
     <tr>
@@ -144,12 +166,13 @@ Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lis
         <img src="https://img.shields.io/badge/Hugging_Face-Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
         <img src="https://img.shields.io/badge/Qdrant-Vector_DB-DC2626?style=flat-square" />
         <img src="https://img.shields.io/badge/FAISS-Similarity_Search-008080?style=flat-square" />
+        <img src="https://img.shields.io/badge/ChromaDB-Corrective_RAG-16A34A?style=flat-square" />
         <img src="https://img.shields.io/badge/Elasticsearch-Hybrid_Search-005571?style=flat-square&logo=elasticsearch&logoColor=white" />
         <img src="https://img.shields.io/badge/Faster--Whisper-ASR-0F172A?style=flat-square" />
         <img src="https://img.shields.io/badge/Vosk-Offline_TR_ASR-1E293B?style=flat-square" />
         <img src="https://img.shields.io/badge/SBERT-Multilingual%2FTR-4F46E5?style=flat-square" />
         <br/>
-        Hibrit Arama (Dense + BM25 + RRF), Text-to-SQL + Vektör Yönlendirme, PEFT/QLoRA Fine-Tuning, Yerel NER, Çevrimdışı Türkçe Sesli Komut (ASR), TextTiling Semantik Konu Bölümleme, Yeniden Sıralama (Reranking) ve Halüsinasyon Kontrolü.
+        Hibrit Arama (Dense + BM25 + RRF), Corrective RAG &amp; Batch Grader, Text-to-SQL + Vektör Yönlendirme, PEFT/QLoRA Fine-Tuning, Yerel NER, Çevrimdışı Türkçe Sesli Komut (ASR), TextTiling Semantik Konu Bölümleme ve Halüsinasyon Kontrolü.
       </td>
     </tr>
     <tr>
@@ -184,6 +207,7 @@ Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lis
       <td>
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
         <img src="https://img.shields.io/badge/TypeScript-Node.js-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Next.js_15-React_Flow-0F172A?style=flat-square&logo=nextdotjs&logoColor=white" />
         <img src="https://img.shields.io/badge/React_19-Vite-61DAFB?style=flat-square&logo=react&logoColor=black" />
         <img src="https://img.shields.io/badge/PySide6-Win32_Desktop-41CD52?style=flat-square&logo=qt&logoColor=white" />
         <img src="https://img.shields.io/badge/Kotlin-Android_14-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
@@ -192,7 +216,7 @@ Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lis
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
         <img src="https://img.shields.io/badge/Pytest_%7C_Vitest-0F172A?style=flat-square" />
         <br/>
-        Asenkron REST &amp; SSE Akışları, Mobil PWA (WebRTC/Canvas), Yerel Android (Kotlin), Sistem Tepsisi Masaüstü Uygulamaları, SQLite / Firebase, Telegram &amp; WhatsApp (Baileys) Köprüleri, Grafana ve Otomatik Test Paketleri.
+        Asenkron REST &amp; SSE Akışları, Next.js 15 + React Flow Mimari Görselleştirme, Mobil PWA (WebRTC/Canvas), İstemci PDF İşleme (<code>pdf-lib</code>/<code>PDF.js</code>), Yerel Android (Kotlin), Sistem Tepsisi Masaüstü Uygulamaları, SQLite / Firebase, Telegram &amp; WhatsApp (Baileys) Köprüleri, Grafana ve Otomatik Test Paketleri.
       </td>
     </tr>
     <tr>
@@ -218,13 +242,13 @@ Tüm araştırma kodları, uçtan uca uygulamalar ve temel modüller mantıksal 
 
 | Koleksiyon | Açıklama & Kapsam | Proje Hacmi | Temel Teknolojiler |
 | :--- | :--- | :-: | :--- |
-| **[`generative-ai-llm-lab`](https://github.com/Rasittekin18/generative-ai-llm-lab)** | SecondBrain Assistant, WP-PC Pilot (MCP), ReceiptGuard AI (VLM+SQL+RAG), LectureMind, ContextLingo, n8n Ollama Telegram ajanı, LangGraph/LangChain ReAct & RAG uygulamaları ve Mistral-7B PEFT/QLoRA fine-tuning. | **12 Proje** | LangGraph, MCP, Google GenAI, Ollama, FastAPI, PEFT/QLoRA |
+| **[`generative-ai-llm-lab`](https://github.com/Rasittekin18/generative-ai-llm-lab)** | ArchLens Studio (AST + Next.js 15), DeepResearch AI (WIP), RepairCoach AI (LangGraph HITL + ChromaDB, WIP), SecondBrain Assistant, WP-PC Pilot (MCP), ReceiptGuard AI (VLM+SQL+RAG), LectureMind, ContextLingo, n8n Ollama ajanı ve Mistral-7B PEFT/QLoRA fine-tuning. | **15 Proje** | LangGraph, MCP, Next.js 15, ChromaDB, Google GenAI, Ollama, FastAPI |
 | **[`reinforcement-learning-lab`](https://github.com/Rasittekin18/reinforcement-learning-lab)** | Smart Wake-Up RL Assistant Capstone (PyTorch DQN + Streamlit Q-Inspector + Android 14 Kotlin), Tabular Q-Learning, DQN (Experience Replay), özel Pygame ortam tasarımı ve Atari Pong DCQL görsel ajan mimarileri. | **5 Proje** | Gymnasium, PyTorch DQN, TensorFlow, Pygame, Kotlin Android |
 | **[`computer-vision-projects`](https://github.com/Rasittekin18/computer-vision-projects)** | SnapMeasure 3D metroloji PWA, DocSnap Desktop v2.0 belge tarama/OCR stüdyosu, DeskPosture Guardian ergonomi asistanı, sürücü yorgunluk/şerit/otopark sistemleri, MediaPipe 3D takip ve YOLOv8 algılama. | **15 Proje** | OpenCV, MediaPipe, YOLOv8, PyTorch, FastAPI, Tesseract-OCR |
 | **[`applied-machine-learning`](https://github.com/Rasittekin18/applied-machine-learning)** | JobFit AI (Streamlit/NLP CV analizörü), yakıt tüketimi regresyonu, kalp krizi ve kanser sınıflandırması, Titanic, su kalitesi/mutluluk/uzay EDA çalışmaları ve 60+ algoritmik notebook. | **11 Proje** | Scikit-Learn, TF-IDF, Streamlit, Plotly, Pandas, Pytest |
 | **[`deep-learning-foundations`](https://github.com/Rasittekin18/deep-learning-foundations)** | AirTouch v2.1 Pro (21-nokta el iskeleti + PyTorch + Vosk TR sesli kontrol), ANN, CNN, RNN/LSTM, ResNet, Transfer Learning, GANs, Denoising AutoEncoder ve çok görevli MNIST modeli. | **6 Proje** | PyTorch, TensorFlow, MediaPipe, Vosk, Streamlit, AutoEncoders |
 | **[`data-science-roadmap`](https://github.com/Rasittekin18/data-science-roadmap)** | Süpermarket fiyat trendleri ve sepet optimizasyonu (Tidy Data, Tukey IQR), Python & OOP mimarisi, Rent-a-Car simülasyonu, NumPy/Pandas veri işleme, Plotly görselleştirmeleri ve istatistik temelleri. | **6 Modül** | Python OOP, NumPy, Pandas, Plotly, Statistics |
-| **[`web-applications-showcase`](https://github.com/Rasittekin18/web-applications-showcase)** | LearnLanguage (React 19/TypeScript/Vitest/Firebase), klasör seçimi ve doğal sıralamalı tarayıcı tabanlı Photo-to-PDF dönüştürücü ve Misafir Modu, çoklu tema, JSON yedekleme ve bulut senkronizasyonlu Planner App. | **3 Proje** | React 19, TypeScript, Vite, Vitest, Firebase, Canvas API |
+| **[`web-applications-showcase`](https://github.com/Rasittekin18/web-applications-showcase)** | LearnLanguage (React 19/TypeScript/Vitest/Firebase), 7 araçlı tarayıcı tabanlı PhotoPDF Studio (birleştirme, bölme, sıkıştırma, filigran, belge tarama modu) ve Misafir Modu, çoklu tema, JSON yedekleme ve bulut senkronizasyonlu Planner App. | **3 Proje** | React 19, TypeScript, Vite, Vitest, Firebase, `pdf-lib` / `PDF.js` |
 
 ---
 
