@@ -9,7 +9,7 @@
 <br/>
 
 [![Website](https://img.shields.io/badge/Website-rasittekin.com-0F172A?style=for-the-badge&logo=google-chrome&logoColor=38BDF8)](https://www.rasittekin.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Frasittekin-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rasittekin)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-in%2Frasittekin-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rasittekin)
 [![GitHub](https://img.shields.io/badge/GitHub-rasittekin18-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rasittekin18)
 [![Email](https://img.shields.io/badge/Email-info%40rasittekin.com-D9381E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@rasittekin.com)
 [![Location](https://img.shields.io/badge/Location-Istanbul%2C_Turkey-1E293B?style=for-the-badge&logo=google-maps&logoColor=white)](#)
@@ -150,12 +150,12 @@ Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lis
     <tr>
       <td><b>Otonom Ajanlar, Orkestrasyon &amp; MCP</b></td>
       <td>
-        <img src="https://img.shields.io/badge/LangGraph-StateGraph-0F172A?style=flat-square" />
+        <img src="https://img.shields.io/badge/LangGraph-StateGraph-0F172A?style=flat-square&logo=langgraph&logoColor=white" />
         <img src="https://img.shields.io/badge/LangChain-v0.2%2B-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
         <img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-4F46E5?style=flat-square" />
-        <img src="https://img.shields.io/badge/Google_GenAI-Antigravity_SDK-0284C7?style=flat-square" />
+        <img src="https://img.shields.io/badge/Google_GenAI-Antigravity_SDK-0284C7?style=flat-square&logo=googlegemini&logoColor=white" />
         <img src="https://img.shields.io/badge/n8n-AI_Agents-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
-        <img src="https://img.shields.io/badge/Ollama-Local_LLM%2FVLM-1E293B?style=flat-square" />
+        <img src="https://img.shields.io/badge/Ollama-Local_LLM%2FVLM-1E293B?style=flat-square&logo=ollama&logoColor=white" />
         <br/>
         Çoklu Ajan Sistemleri (Multi-Agent Systems), ReAct Deseni, LangGraph HITL (<code>interrupt</code>/<code>resume</code>) Döngüleri, Paralel <code>asyncio</code> Yürütme, Pydantic v2 Yapılandırılmış Çıktılar, Ajan Akış Simülasyonu, Salt-Okunur SQL &amp; 2 Adımlı Güvenlik Duvarları.
       </td>
@@ -199,12 +199,13 @@ Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lis
         <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
         <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" />
         <br/>
-        Pekiştirmeli Öğrenme (Tabular Q-Learning, Deep Q-Networks DQN, DCQL, Anti-Hacking Reward Shaping, Custom Gym Ortam Tasarımı), MLP, AutoEncoders, CNN, RNN/LSTM, ResNet, GANs, Topluluk Öğrenmesi (Ensemble), 5-Fold Çapraz Doğrulama, Özellik Mühendisliği, TF-IDF ve İstatistiksel Modelleme.
+        Pekiştirmeli Öğrenme (Tabular Q-Learning, Deep Q-Networks DQN, DCQL, Anti-Hacking Reward Shaping, Custom Gymnasium/Pygame Ortam Tasarımı), MLP, AutoEncoders, CNN, RNN/LSTM, ResNet, GANs, Topluluk Öğrenmesi (Ensemble), 5-Fold Çapraz Doğrulama, Özellik Mühendisliği, TF-IDF ve İstatistiksel Modelleme.
       </td>
     </tr>
     <tr>
       <td><b>Full-Stack, Masaüstü, Bulut &amp; Test</b></td>
       <td>
+        <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white" />
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
         <img src="https://img.shields.io/badge/TypeScript-Node.js-3178C6?style=flat-square&logo=typescript&logoColor=white" />
         <img src="https://img.shields.io/badge/Next.js_15-React_Flow-0F172A?style=flat-square&logo=nextdotjs&logoColor=white" />
@@ -212,9 +213,11 @@ Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lis
         <img src="https://img.shields.io/badge/PySide6-Win32_Desktop-41CD52?style=flat-square&logo=qt&logoColor=white" />
         <img src="https://img.shields.io/badge/Kotlin-Android_14-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
         <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-        <img src="https://img.shields.io/badge/AWS-S3_%7C_Athena_%7C_Lambda-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" />
+        <img src="https://custom-icon-badges.demolab.com/badge/AWS-S3_%7C_Athena_%7C_Lambda-232F3E?style=flat-square&logo=aws&logoColor=white" />
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-        <img src="https://img.shields.io/badge/Pytest_%7C_Vitest-0F172A?style=flat-square" />
+        <img src="https://img.shields.io/badge/SQLite_%7C_Firebase-0F172A?style=flat-square&logo=sqlite&logoColor=white" />
+        <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" />
+        <img src="https://img.shields.io/badge/Pytest_%7C_Vitest-0F172A?style=flat-square&logo=pytest&logoColor=white" />
         <br/>
         Asenkron REST &amp; SSE Akışları, Next.js 15 + React Flow Mimari Görselleştirme, Mobil PWA (WebRTC/Canvas), İstemci PDF İşleme (<code>pdf-lib</code>/<code>PDF.js</code>), Yerel Android (Kotlin), Sistem Tepsisi Masaüstü Uygulamaları, SQLite / Firebase, Telegram &amp; WhatsApp (Baileys) Köprüleri, Grafana ve Otomatik Test Paketleri.
       </td>
