@@ -16,15 +16,20 @@
 
 <br/>
 
-**7 Curated Monorepos &nbsp;&bull;&nbsp; 61+ Applied Projects & Production Apps &nbsp;&bull;&nbsp; Hardware-to-Cloud & Agentic AI**
+**7 Curated Monorepos &nbsp;&bull;&nbsp; 4 Standalone Systems &nbsp;&bull;&nbsp; 65+ Applied Projects**
+
+<br/>
+
+[Profil](#profil) &nbsp;&bull;&nbsp; [Amiral Gemisi Sistemler](#amiral-gemisi) &nbsp;&bull;&nbsp; [Üretim Uygulamaları](#uygulamalar) &nbsp;&bull;&nbsp; [Teknik Yetkinlikler](#yetkinlikler) &nbsp;&bull;&nbsp; [Monorepolar](#monorepolar) &nbsp;&bull;&nbsp; [Eğitim &amp; Deneyim](#deneyim)
 
 </div>
 
 ---
 
+<a id="profil"></a>
 ## Profesyonel Profil
 
-Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lisansı ile uzmanlaşmış, gömülü donanım seviyesinden dağıtık otonom yapay zeka sistemlerine kadar uçtan uca üretim yazılımları inşa eden Yapay Zeka Mühendisiyim. Çalışmalarım; deterministik mühendislik güvenilirliğini modern LLM ajanları, çok modlu bilgi geri çağırma ve gerçek zamanlı bilgisayarlı görü mimarileriyle birleştirmeye odaklanır:
+Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lisansıyla uzmanlaşan, gömülü donanım seviyesinden dağıtık otonom yapay zeka sistemlerine kadar uçtan uca üretim yazılımları inşa eden Yapay Zeka Mühendisiyim. Çalışmalarım; deterministik mühendislik güvenilirliğini modern LLM ajanları, çok modlu bilgi geri çağırma ve gerçek zamanlı bilgisayarlı görü mimarileriyle birleştirmeye odaklanır:
 
 - **Çoklu Ajan Orkestrasyonu, MCP & Otomasyon:** LangGraph/StateGraph (`interrupt()` / `Command(resume=...)` döngüsel HITL) ve `asyncio` paralel iş hatları, TypeScript/Python **Model Context Protocol (MCP)** sunucuları, deterministik kod tabanı mimari analizi ve ajan akış simülatörleri, n8n otonom iş akışları ve 2 adımlı güvenlik duvarlı ajan sistemleri tasarlıyorum.
 - **Hibrit & Çok Modlu RAG (VLM + SQL + Vector):** Yerel (Ollama, Faster-Whisper, Vosk, Türkçe SBERT) ve bulut (Gemini, OpenAI, Groq) modellerini salt-okunur SQLite, FAISS/Qdrant/ChromaDB (Corrective RAG), Dense + BM25 + RRF hibrit arama, ücretsiz web arama fallback'i ve Pydantic v2 yapılandırılmış çıktılarla birleştiren halüsinasyon kontrollü sistemler geliştiriyorum.
@@ -33,6 +38,7 @@ Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lis
 
 ---
 
+<a id="amiral-gemisi"></a>
 ## Öne Çıkan Amiral Gemisi Sistemler
 
 <table>
@@ -44,16 +50,16 @@ Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lis
         <img src="https://img.shields.io/badge/PaddleOCR-Text_Extraction-0284C7?style=flat-square" />
         <img src="https://img.shields.io/badge/OpenCV-Edge_Inference-4F46E5?style=flat-square" />
       </p>
-      <p>Gerçek zamanlı video akışlarında araç plakalarını tespit eden ve optik karakter tanımasını (OCR) yüksek doğruluk ve düşük gecikme ile gerçekleştiren derin öğrenme boru hattı. Kenar bilişim ortamlarında gerçek zamanlı çıkarım (inference) için optimize edilmiştir.</p>
+      <p>Canlı IP kamera akışı, video dosyaları ve toplu görüntülerde araç plakalarını YOLOv8 ile tespit edip PaddleOCR ile <code>&gt;90%</code> doğrulukta okuyan gerçek zamanlı plaka tanıma boru hattı. Düşük kaynaklı ve gömülü/uç (Edge AI) ortamlarda düşük gecikmeli çıkarım için optimize edilmiştir.</p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/Rasittekin18/Bus-Connect">Bus-Connect — Vehicle Telemetry &amp; Cloud IoT</a></h3>
       <p align="center">
         <img src="https://img.shields.io/badge/STM32-CAN_Bus_(C)-0F172A?style=flat-square" />
-        <img src="https://img.shields.io/badge/ESP32-IoT_Uplink-0284C7?style=flat-square" />
-        <img src="https://img.shields.io/badge/AWS-S3_%26_Athena-4F46E5?style=flat-square" />
+        <img src="https://img.shields.io/badge/ESP8266_%2F_ESP32-MQTT_%26_HTTP-0284C7?style=flat-square" />
+        <img src="https://img.shields.io/badge/AWS-IoT_Core_%7C_Lambda_%7C_Athena-4F46E5?style=flat-square" />
       </p>
-      <p>Otobüs ve ticari araçlardan CAN Bus telemetri verilerini C dilinde programlanan STM32 ile okuyan, ESP32 üzerinden AWS S3'e aktaran, AWS Athena ile SQL tabanlı sorgulayıp Grafana üzerinde gerçek zamanlı filo metriklerini görselleştiren endüstriyel IoT platformu.</p>
+      <p>Çift STM32 mimarisiyle (<code>F303RE</code> gerçek zamanlı 9 CAN sinyali + SD kart, <code>F446RE</code> Vector CANalyzer uyumlu ASC log kaydı) toplanan araç telemetrisini ESP8266 (MQTT &rarr; AWS IoT Core) ve ESP32 (HTTP &rarr; S3) üzerinden buluta aktaran; AWS Lambda (DBC çözümleme, JSON&rarr;CSV), AWS Athena ve Grafana ile izleyen endüstriyel IoT platformu.</p>
     </td>
   </tr>
   <tr>
@@ -84,7 +90,7 @@ Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lis
         <img src="https://img.shields.io/badge/Baileys-WhatsApp_Bridge-0284C7?style=flat-square" />
         <img src="https://img.shields.io/badge/Antigravity_SDK-Gemini_Worker-4F46E5?style=flat-square" />
       </p>
-      <p>Geliştirilme aşamasında olan; WhatsApp (Kendime Mesaj) üzerinden Windows bilgisayarı ve Antigravity/Gemini yapay zeka ajanlarını yöneten çift yönlü otomasyon köprüsü. JID/LID beyaz listesi, 2 adımlı 4 haneli onay kodları, <code>127.0.0.1</code> Bearer-token yerel API ve IDE ajanları için 6 araçlı <code>stdio</code> TypeScript MCP sunucusu içerir.</p>
+      <p>WhatsApp (Kendime Mesaj) üzerinden Windows bilgisayarı ve Antigravity/Gemini yapay zeka ajanlarını yöneten çift yönlü otomasyon köprüsü. JID/LID beyaz listesi, 2 adımlı 4 haneli onay kodları, <code>127.0.0.1</code> Bearer-token yerel API ve IDE ajanları için 6 araçlı <code>stdio</code> TypeScript MCP sunucusu içerir.</p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/Rasittekin18/computer-vision-projects/tree/main/SnapMeasure_3D">SnapMeasure 3D — Single-Reference 2D/3D Metrology PWA</a></h3>
@@ -104,7 +110,7 @@ Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lis
         <img src="https://img.shields.io/badge/FastAPI-Python_AST-0284C7?style=flat-square" />
         <img src="https://img.shields.io/badge/Zero_API_Key-Docker_%26_Desktop-4F46E5?style=flat-square" />
       </p>
-      <p>Harici API anahtarı gerektirmeden yerel proje klasörlerini (Python AST, JS/TS import, FastAPI endpoint, Docker/Compose, <code>AGENTS.md</code>/<code>.claude/</code> yapıları) deterministik olarak tarayıp tıklanabilir sistem mimarisi çıkaran etkileşimli masaüstü/web aracı. Kaynak kod önizlemesi ve adım adım Agentic Engineering akış simülasyonları (Context Stack, Ralph Loop, MCP vs Skills, Multi-Agent Swarm) sunar.</p>
+      <p>Harici API anahtarı gerektirmeden yerel proje klasörlerini (Python AST, JS/TS import, FastAPI endpoint, Docker/Compose, <code>AGENTS.md</code>/<code>.claude/</code> yapıları) deterministik olarak tarayıp tıklanabilir sistem mimarisi çıkaran etkileşimli masaüstü/web aracı. Tek tıkla konsolsuz masaüstü başlatıcısı, kaynak kod önizlemesi, Pytest/Vitest test altyapısı ve Agentic Engineering akış simülasyonları (Context Stack, Ralph Loop, MCP vs Skills, Multi-Agent Swarm) sunar.</p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/Rasittekin18/generative-ai-llm-lab/tree/main/RepairCoach-AI">RepairCoach AI — Differential Repair Coach (WIP)</a></h3>
@@ -113,14 +119,15 @@ Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lis
         <img src="https://img.shields.io/badge/ChromaDB-Corrective_RAG-0284C7?style=flat-square" />
         <img src="https://img.shields.io/badge/Gemini_Vision-Safety_Guardrail-4F46E5?style=flat-square" />
       </p>
-      <p>Aktif geliştirme aşamasında olan; <code>LangGraph</code> <code>interrupt()</code>/<code>Command(resume=...)</code> döngüsüyle adım adım fiziksel eleme testleri yaptıran multimodal ev/cihaz tamir koçu. Gaz/voltaj/duman risklerinde DIY adımlarını kilitleyen <code>SafetyAssessment</code> kalkanı, yerel PDF kılavuzları için <code>ChromaDB</code> Corrective RAG, DuckDuckGo web yedeği ve <code>SqliteSaver</code> oturum kalıcılığı içerir.</p>
+      <p><code>LangGraph</code> <code>interrupt()</code>/<code>Command(resume=...)</code> döngüsüyle adım adım fiziksel eleme testleri yaptıran multimodal ev/cihaz tamir koçu. Gaz/voltaj/duman risklerinde DIY adımlarını kilitleyen <code>SafetyAssessment</code> kalkanı, yerel PDF kılavuzları için <code>ChromaDB</code> Corrective RAG, DuckDuckGo web yedeği ve <code>SqliteSaver</code> oturum kalıcılığı içerir.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-## Yakın Dönem Üretim Uygulamaları
+<a id="uygulamalar"></a>
+## Üretim Uygulamaları & Bağımsız Repolar
 
 | Uygulama | Alan | Mimari & Öne Çıkan Özellikler | Temel Teknolojiler |
 | :--- | :--- | :--- | :--- |
@@ -134,9 +141,12 @@ Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lis
 | **[`AirTouch v2.1 Pro`](https://github.com/Rasittekin18/deep-learning-foundations/tree/main/AirTouch)** | Temassız Kontrol & Sesli AI | 21 noktalı 3D el iskeleti (`MediaPipe` + PyTorch Residual MLP), çevrimdışı Türkçe sesli komut (`Vosk`), dinamik YouTube açma, 4 katmanlı anti-spam koruması ve çift ekran PiP HUD (52 Pytest testi). | PyTorch, MediaPipe, Vosk TR ASR, OpenCV, Streamlit, Pytest |
 | **[`Smart Wake-Up RL`](https://github.com/Rasittekin18/reinforcement-learning-lab/tree/main/05-smart-wake-up-assistant)** | Pekiştirmeli Öğrenme & Mobil | Biyolojik sirkadiyen uyku simülasyonu, anti-hacking ödül şekillendirmeli PyTorch DQN, interaktif Q-Inspector Streamlit paneli ve sıfır bağımlılıklı yerel Android 14 (Kotlin) uygulaması (17 test). | PyTorch DQN, Gymnasium, Streamlit, Android (Kotlin), Pytest |
 | **[`PhotoPDF Studio`](https://github.com/Rasittekin18/web-applications-showcase/tree/main/photo-to-pdf)** | İstemci PDF Stüdyosu | Sunucuya dosya yüklemeden tarayıcıda çalışan 7 araçlı kapsamlı PDF stüdyosu: Fotoğraf-PDF (doğal sıralama & belge tarama modu), Birleştir, Böl, Düzenle, PDF-Fotoğraf, Sıkıştır ve Türkçe Filigran/Sayfa Numarası. | Vanilla JS, `jsPDF`, `pdf-lib`, `PDF.js`, `JSZip`, Canvas API |
+| **[`Vehicle Recognition System`](https://github.com/Rasittekin18/Vehicle-Recognition-System)** | Araç Tanıma & JSON AI | Görüntülerden araçların plaka, marka, model, renk ve gövde tipini tespit edip LLM/veritabanı entegrasyonuna hazır yapılandırılmış JSON çıktısı üreten bağımsız repo. | YOLOv8, FastANPR, PaddleOCR, MobileNetV3, Python |
+| **[`Smart SubAudit`](https://github.com/Rasittekin18/SmartSubAudit)** | Finansal ML Denetimi | Dijital abonelikleri birim kullanım başına maliyet (Cost-per-Unit) metriğiyle analiz eden, ML kullanım tahmini, paket çakışma tespiti ve PDF raporlama sunan platform. | Python, Streamlit, SQLite, Scikit-Learn, Plotly, ReportLab |
 
 ---
 
+<a id="yetkinlikler"></a>
 ## Uzmanlık Alanları & Teknik Yetkinlikler
 
 <table>
@@ -185,7 +195,7 @@ Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lis
         <img src="https://img.shields.io/badge/MediaPipe-00897B?style=flat-square&logo=google&logoColor=white" />
         <img src="https://img.shields.io/badge/PyMuPDF-PDF_Vision-0284C7?style=flat-square" />
         <br/>
-        Gerçek Zamanlı Nesne Tespiti &amp; ANPR, 2D Çift Yönlü Homografi &amp; 3D <code>solvePnP</code> Metroloji, ArUco &amp; EXIF Kalibrasyonu, İskelet/Ergonomi Anomali Tespiti, Aydınlatma Normalizasyonu ve Edge Çıkarım.
+        Gerçek Zamanlı Nesne Tespiti &amp; ANPR, MobileNetV3 Sınıflandırma, 2D Çift Yönlü Homografi &amp; 3D <code>solvePnP</code> Metroloji, ArUco &amp; EXIF Kalibrasyonu, İskelet/Ergonomi Anomali Tespiti, Aydınlatma Normalizasyonu ve Edge Çıkarım.
       </td>
     </tr>
     <tr>
@@ -213,7 +223,7 @@ Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lis
         <img src="https://img.shields.io/badge/PySide6-Win32_Desktop-41CD52?style=flat-square&logo=qt&logoColor=white" />
         <img src="https://img.shields.io/badge/Kotlin-Android_14-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
         <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-        <img src="https://custom-icon-badges.demolab.com/badge/AWS-S3_%7C_Athena_%7C_Lambda-232F3E?style=flat-square&logo=aws&logoColor=white" />
+        <img src="https://custom-icon-badges.demolab.com/badge/AWS-IoT_Core_%7C_S3_%7C_Lambda_%7C_Athena-232F3E?style=flat-square&logo=aws&logoColor=white" />
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
         <img src="https://img.shields.io/badge/SQLite_%7C_Firebase-0F172A?style=flat-square&logo=sqlite&logoColor=white" />
         <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" />
@@ -226,12 +236,12 @@ Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lis
       <td><b>Gömülü Sistemler, IoT &amp; Donanım</b></td>
       <td>
         <img src="https://img.shields.io/badge/STM32_(C)-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" />
-        <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" />
+        <img src="https://img.shields.io/badge/ESP32_%2F_ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white" />
         <img src="https://img.shields.io/badge/CAN_Bus-Automotive-D97706?style=flat-square" />
         <img src="https://img.shields.io/badge/Altium_Designer-A5915F?style=flat-square" />
         <img src="https://img.shields.io/badge/Proteus-0284C7?style=flat-square" />
         <br/>
-        Araç Telemetrisi, IoT Veri Toplama Katmanları, Güç Dönüşüm Devreleri (Flyback, PWM), Özel PCB Tasarımı, Osiloskop/Multimetre ile Donanım Doğrulama ve EMC/EMI Uyumluluğu.
+        Araç Telemetrisi, MQTT / CAN Bus (DBC &amp; ASC), IoT Veri Toplama Katmanları, Güç Dönüşüm Devreleri (Flyback, PWM), Özel PCB Tasarımı, Osiloskop/Multimetre ile Donanım Doğrulama ve EMC/EMI Uyumluluğu.
       </td>
     </tr>
   </tbody>
@@ -239,6 +249,7 @@ Elektrik-Elektronik Mühendisliği lisans temeli üzerine Yapay Zeka yüksek lis
 
 ---
 
+<a id="monorepolar"></a>
 ## Tematik Monorepolar & Portföy Koleksiyonları
 
 Tüm araştırma kodları, uçtan uca uygulamalar ve temel modüller mantıksal monorepolarda toplanmış ve kapsamlı dokümantasyonla sunulmuştur:
@@ -255,6 +266,7 @@ Tüm araştırma kodları, uçtan uca uygulamalar ve temel modüller mantıksal 
 
 ---
 
+<a id="deneyim"></a>
 ## Eğitim & Profesyonel Deneyim
 
 ### Eğitim
